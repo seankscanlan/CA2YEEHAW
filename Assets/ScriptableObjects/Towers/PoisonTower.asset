@@ -21,13 +21,13 @@ MonoBehaviour:
   fireRate: 3
   damage: 20
   projectileSpeed: 8
-  targetMode: 0
+  targetMode: 3
   effectType: 2
   slowMultiplier: 0.1
   slowDuration: 2
-  poisonDamagePerTick: 2
-  poisonDuration: 10
-  poisonTickRate: 3
+  poisonDamagePerTick: 10
+  poisonDuration: 15
+  poisonTickRate: 0.5
   splashRadius: 1.5
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}

@@ -21,7 +21,7 @@ MonoBehaviour:
   fireRate: 50
   damage: 10
   projectileSpeed: 5
-  targetMode: 0
+  targetMode: 1
   effectType: 5
   slowMultiplier: 0.1
   slowDuration: 2
@@ -32,9 +32,9 @@ MonoBehaviour:
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
   stunDuration: 1
-  burnDamagePerTick: 7
-  burnDuration: 2
-  burnTickRate: 0.5
+  burnDamagePerTick: 10
+  burnDuration: 3
+  burnTickRate: 1.5
   resourceGain: 5
   resourceInterval: 5
   upgradeLevels:
